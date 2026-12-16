@@ -74,7 +74,7 @@
         "ru": "Проекты"
       },
       "description": {
-        "tr": "Mekânlardan seçilmiş kareler; görseller temsilîdir.",
+        "tr": "",
         "en": "Frames selected from spaces; images are representative.",
         "ar": "لقطات مختارة من المساحات؛ الصور تمثيلية.",
         "de": "Ausgewählte Aufnahmen aus den Räumlichkeiten; Bilder sind repräsentativ.",
@@ -104,10 +104,10 @@
         "ru": "Осмотр"
       },
       "description": {
-        "tr": "Plandan oda seçerek keşif talebi (demo).",
-        "en": "Visit request by picking rooms on the plan (demo).",
+        "tr": "Plandan oda seçerek keşif talebi.",
+        "en": "Visit request by picking rooms on the plan.",
         "ar": "طلب زيارة باختيار الغرف من المخطط (تجريبي).",
-        "de": "Besichtigungswunsch durch Auswahl von Zimmern im Grundriss (Demo).",
+        "de": "Besichtigungswunsch durch Auswahl von Zimmern im Grundriss.",
         "ru": "Запрос на осмотр путём выбора комнат на плане (демо)."
       },
       "path": "teklif-al",
