@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1897,7 +1897,7 @@
           "ru": "От пустой комнаты к уютному дому"
         },
         "metin": {
-          "tr": "Sürgüyü çekin: bir yanda odanın boş hâli, öbür yanda stüdyonun önerdiği düzen. Konsept, çizim ve uygulama tek elden. İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Sürgüyü çekin: bir yanda odanın boş hâli, öbür yanda stüdyonun önerdiği düzen. Konsept, çizim ve uygulama tek elden.",
           "en": "Drag the slider: the bare room on one side, the layout the studio proposes on the other. Concept, drawings and site work from one hand. Content is fictional; images are representative.",
           "ar": "اسحب المؤشر: الغرفة فارغة في جهة، والتنسيق الذي يقترحه الاستوديو في الجهة الأخرى. المفهوم والرسومات والتنفيذ من يد واحدة. المحتوى افتراضي والصور تمثيلية.",
           "de": "Schieberegler ziehen: links der leere Raum, rechts der vom Studio vorgeschlagene Grundriss. Konzept, Zeichnungen und Ausführung aus einer Hand. Inhalt ist fiktiv; Bilder sind repräsentativ.",
@@ -2793,7 +2793,7 @@
         "alt": "",
         "ikon": "",
         "not": {
-          "tr": "İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "",
           "en": "Content is fictional; images are representative.",
           "ar": "المحتوى افتراضي والصور تمثيلية.",
           "de": "Inhalte sind fiktiv; Bilder sind repräsentativ.",
@@ -2920,7 +2920,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Ankara’da konut ve küçük ticari mekânlar için kurgusal iç mimarlık stüdyosu. İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Ankara’da konut ve küçük ticari mekânlar için kurgusal iç mimarlık stüdyosu.",
           "en": "A fictional interior studio for homes and small commercial spaces in Ankara. Content is fictional; images are representative.",
           "ar": "استوديو عمارة داخلية افتراضي للمنازل والمساحات التجارية الصغيرة في أنقرة. المحتوى افتراضي والصور تمثيلية.",
           "de": "Fiktives Innenarchitekturstudio für Wohnungen und kleine Gewerberäume in Ankara. Die Inhalte sind fiktiv; die Bilder sind symbolisch.",
@@ -2944,7 +2944,7 @@
         },
         "cta_url": "teklif-al",
         "rightsText": {
-          "tr": "Tüm hakları saklıdır · Görseller temsilîdir.",
+          "tr": "",
           "en": "All rights reserved · Images are representative.",
           "ar": "جميع الحقوق محفوظة · الصور تمثيلية.",
           "de": "Alle Rechte vorbehalten · Die Bilder sind symbolisch.",
@@ -2968,7 +2968,7 @@
         "nlShow": true,
         "nlGonderim": "mailto",
         "about": {
-          "tr": "Kalem Stüdyo demo temadır; içerik kurgusaldır, görseller temsilîdir.",
+          "tr": "",
           "en": "Kalem Studio is a demo theme; content is fictional and images are representative.",
           "ar": "استوديو كالم قالب تجريبي؛ المحتوى افتراضي والصور تمثيلية.",
           "de": "Kalem Studio ist ein Demo-Theme; Inhalte sind fiktiv, Bilder sind exemplarisch.",
@@ -3025,7 +3025,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3125,7 +3125,7 @@
           "ru": "Стеклянный проект на столе"
         },
         "metin": {
-          "tr": "Üstteki kartı kaydırıp atın ya da oklarla gezin; her kart bir mekândan bir kare. İçerik kurgusaldır; görseller temsilîdir.",
+          "tr": "Üstteki kartı kaydırıp atın ya da oklarla gezin; her kart bir mekândan bir kare.",
           "en": "Swipe the top card away or use the arrows; each card is a frame from one space. Content is fictional; images are representative.",
           "ar": "اسحب البطاقة العلوية جانبًا أو استخدم الأسهم؛ كل بطاقة لقطة من مساحة واحدة. المحتوى افتراضي والصور تمثيلية.",
           "de": "Wischen Sie die obere Karte weg oder navigieren Sie mit den Pfeilen; jede Karte ist ein Ausschnitt aus einem Ort. Inhalte sind fiktiv; Bilder sind repräsentativ.",
@@ -3734,10 +3734,10 @@
           "ru": "Информация об обработке данных"
         },
         "successText": {
-          "tr": "Talebiniz hazırlandı. Keşif günü, stüdyonun onay aramasından sonra kesinleşir. (Demo)",
-          "en": "Your request is ready. The visit day is confirmed after the studio calls you. (Demo)",
+          "tr": "Talebiniz hazırlandı. Keşif günü, stüdyonun onay aramasından sonra kesinleşir.",
+          "en": "Your request is ready. The visit day is confirmed after the studio calls you.",
           "ar": "طلبك جاهز. يصبح يوم الزيارة مؤكدًا بعد اتصال الاستوديو. (تجريبي)",
-          "de": "Ihre Anfrage wurde erstellt. Der Termin für die Besichtigung wird nach dem Bestätigungsanruf des Studios festgelegt. (Demo)",
+          "de": "Ihre Anfrage wurde erstellt. Der Termin für die Besichtigung wird nach dem Bestätigungsanruf des Studios festgelegt.",
           "ru": "Ваша заявка готова. Дата осмотра будет подтверждена после звонка со стороны студии. (Демо)"
         },
         "konu": {

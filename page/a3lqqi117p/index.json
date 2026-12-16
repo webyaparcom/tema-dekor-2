@@ -8,10 +8,10 @@
     "ru": "Осмотр"
   },
   "description": {
-    "tr": "Plandan oda seçerek keşif talebi (demo).",
-    "en": "Visit request by picking rooms on the plan (demo).",
+    "tr": "Plandan oda seçerek keşif talebi.",
+    "en": "Visit request by picking rooms on the plan.",
     "ar": "طلب زيارة باختيار الغرف من المخطط (تجريبي).",
-    "de": "Besichtigungswunsch durch Auswahl von Zimmern im Grundriss (Demo).",
+    "de": "Besichtigungswunsch durch Auswahl von Zimmern im Grundriss.",
     "ru": "Запрос на осмотр путём выбора комнат на плане (демо)."
   },
   "keyword": {
